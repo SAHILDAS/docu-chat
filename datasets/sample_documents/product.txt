@@ -1,0 +1,1 @@
+The Selkie device can pair with two sensors at once. Open the settings pane and enter the six-character code displayed on the sensor. Factory reset requires holding both buttons for 9 seconds.

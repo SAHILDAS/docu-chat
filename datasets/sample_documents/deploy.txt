@@ -1,0 +1,1 @@
+Blue-green production deployment is approved only after a 12-minute staging soak. If production error rates exceed 3 percent, roll back to the previous slot.

@@ -1,0 +1,1 @@
+A standard software release happens on Tuesday. Emergency releases require two approvers and an incident identifier.

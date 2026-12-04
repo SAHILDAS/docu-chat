@@ -1,0 +1,1 @@
+The incident commander publishes an incident timeline within two business days. A severity one incident pages the duty officer and opens an Atlas room.

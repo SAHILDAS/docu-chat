@@ -1,0 +1,1 @@
+PostgreSQL snapshots are taken every 6 hours, retained for 21 days, and restored in a rehearsal every quarter. Backup copies are encrypted using the Flint key.

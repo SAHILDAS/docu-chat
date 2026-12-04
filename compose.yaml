@@ -1,0 +1,13 @@
+services:
+  docuchat:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DOCUCHAT_ALLOW_MODEL_DOWNLOAD: "${DOCUCHAT_ALLOW_MODEL_DOWNLOAD:-0}"
+    volumes:
+      - docuchat-data:/data
+      - docuchat-model:/model-cache
+volumes:
+  docuchat-data:
+  docuchat-model:

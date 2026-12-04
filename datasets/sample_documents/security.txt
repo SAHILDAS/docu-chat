@@ -1,0 +1,1 @@
+Northwind Lantern security policy requires hardware security keys for administrators and yearly phishing training for all staff. Report lost keys to the duty officer.

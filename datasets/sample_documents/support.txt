@@ -1,0 +1,1 @@
+A critical customer support ticket must receive an initial response within 25 minutes. Assign the ticket to the Atlas response queue. Support offers email and chat.

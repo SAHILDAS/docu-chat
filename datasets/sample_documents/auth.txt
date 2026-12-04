@@ -1,0 +1,1 @@
+The Northwind Lantern API uses bearer tokens. Service credentials expire after 45 days. AUTH-012 is the code for an expired service credential.

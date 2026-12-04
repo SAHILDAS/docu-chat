@@ -1,0 +1,1 @@
+Application telemetry is retained for 35 days. Audit trails are retained for 365 days. This schedule applies to operational logs.
